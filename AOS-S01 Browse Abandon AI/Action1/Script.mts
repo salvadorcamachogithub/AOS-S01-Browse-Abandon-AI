@@ -17,3 +17,6 @@ AIUtil.FindTextBlock("Ndvantage DEMO").Click
 
 ' Validation
 AIUtil.FindTextBlock("Ndvantage DEMO").CheckExists True
+
+' Close Browser
+Browser("creationtime:=0").Close
